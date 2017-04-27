@@ -7,7 +7,7 @@ All the setup should be done in a PC that has eDNA client in it
 
 ## App Structure
 ```
-                           eDNA C# API =======> eDNA Http Server ======> Voltage Contour Web App
+   eDNA C# API =======> eDNA Http Server ======> Voltage Contour Web App
 ```
 So make this app work, we need to 
 1. create a server that responds with eDNA point data values
