@@ -44,3 +44,9 @@ So make this app work, we need to
 3. Modify the SCADA points according to the requirement and save the file
 4. Open _index.html_ and press the START_REAL_FETCHING button in the webpage
 5. Cheers :thumbsup: :metal: :boom: :sparkles: :dizzy:
+
+After the sources array is initialized, the bus reactors in and out values needed to be coupled to the sources array. Hence we add 2 new attributes to each element of sources array called br_in, br_out after initialization which makes sources array elements as
+``` javascript
+[latitude, longitude, 1, "eDNA_Point_Address", base_voltage_level, description, br_in, br_out]
+```
+These new attributes will also help in displaying voltage values along with bus reactor info
