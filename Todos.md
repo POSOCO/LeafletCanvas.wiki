@@ -1,0 +1,6 @@
+* Fetch br info also in async.mapseries
+* Accommodate br_in, br_out attributes in sources global variable
+* Display br_in, br_out in voltages tables
+* while sorting br_in in desc show least voltages first with same br_in values
+* while sorting br_out in desc show max voltages first with same br_out values
+* Change sources to sources_g, timeFrames to timeFrames_g
