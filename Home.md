@@ -53,3 +53,6 @@ So make this app work, we need to
    [latitude, longitude, 1, "eDNA_Point_Address", base_voltage_level, description, br_in, br_out]
    ```
    These new attributes will also help in displaying voltage values along with bus reactor info
+
+## Notes
+1. use ``` git rm --cached <file> ``` to remove untracked files already present in index
